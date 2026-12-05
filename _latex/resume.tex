@@ -1,8 +1,31 @@
 %-------------------------
 % Resume in Latex
-% Author : Nicolas Reed (adapted from Jake Gutierrez template)
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
+% Author : Nicolas Reed
+% Template: Jake's Resume, https://github.com/jakegut/resume
+%   (based off of https://github.com/sb2nov/resume)
+%
+% The template is used under the MIT License:
+%
+% Copyright (c) 2020 Jake Gutierrez
+% Copyright (c) 2015 Sourabh Bajaj
+%
+% Permission is hereby granted, free of charge, to any person obtaining a copy
+% of this software and associated documentation files (the "Software"), to deal
+% in the Software without restriction, including without limitation the rights
+% to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+% copies of the Software, and to permit persons to whom the Software is
+% furnished to do so, subject to the following conditions:
+%
+% The above copyright notice and this permission notice shall be included in
+% all copies or substantial portions of the Software.
+%
+% THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+% IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+% FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+% AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+% LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+% OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+% SOFTWARE.
 %------------------------
 
 \documentclass[letterpaper,11pt]{article}
@@ -113,7 +136,7 @@
 
       \vspace{4pt}
 
-      {\small \textbf{Coursework:} Tapeout, Bringup*, Digital Design and Integrated Circuits (with ASIC Lab), Computer Architecture, Operating Systems, Compilers*, Signals and Circuits, Data Structures, Computer Networking, Data Science}
+      {\small \textbf{Coursework:} Tapeout, Bringup, Digital Design and Integrated Circuits (with ASIC Lab), Computer Architecture, Operating Systems, Compilers, Signals and Circuits, Data Structures, Computer Networking, Data Science Foundations}
   \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------
@@ -124,13 +147,13 @@
       {SoC Design Verification Intern}{May 2026 -- August 2026}
       \resumeItemListStart
         \resumeItem{Optimized embedded C calibration firmware, cutting image size by over 25\% while preserving execution latency.}
-        \resumeItem{Engineered an agentic harness that orchestrates parallel LLM workers to explore firmware improvements.}        
+        \resumeItem{Engineered an agentic harness that orchestrates parallel LLM workers to explore firmware improvements.}
         \resumeItem{Designed a UVM testbench with surrounding hardware models to verify a microcontroller and its firmware.}
       \resumeItemListEnd
 
     \resumeSubheading
       {UC Berkeley Electrical Engineering \& Computer Sciences (EECS)}{Berkeley, CA}
-      {Head Teaching Assistant}{June 2024 -- May 2026}
+      {Head Teaching Assistant}{June 2024 -- May 2027}
       \resumeItemListStart
         \resumeItem{Managed a 50+ member course staff supporting 1,200+ students across C, RISC-V, and Python coursework.}
         \resumeItem{Ranked 1st among staff in helpfulness and teaching effectiveness.}
@@ -140,8 +163,9 @@
 
     \resumeSubheading
       {UC Berkeley SLICE Lab}{Berkeley, CA}
-      {Undergraduate Research Assistant}{May 2025 -- May 2026}
+      {Undergraduate Research Assistant}{May 2025 -- November 2026}
       \resumeItemListStart
+        \resumeItem{Performed post-silicon validation, debugging host-core bugs, adding workarounds, and upstreaming RTL fixes.}
         \resumeItem{Ported TVM compilation of ResNet50, TinyLlama, and SmolVLA to Gemmini as a baseline for compiler research.}
         \resumeItem{Profiled RISC-V BOOM using Top-Down Microarchitecture Analysis counters to identify workload bottlenecks.}
       \resumeItemListEnd
@@ -168,9 +192,8 @@
     \resumeProjectHeading
       {\textbf{Physical AI Bringup} - \textit{C++, MLIR, C, Python, Chipyard}}{August 2026 -- December 2026}
       \resumeItemListStart
-        \resumeItem{Implemented an MLIR compiler backend that lowers, schedules, verifies, and encodes custom NPU programs.}
-        \resumeItem{Brought up LLM, VLA, and CNN models end to end on the NPU, offloading nearly all compute bit-exactly.}
-        \resumeItem{Established an NPU kernel library and operator-coverage analysis that maps PyTorch models onto its kernels.}
+        \resumeItem{Wrote MLIR compiler passes that lower, schedule, verify, and encode PyTorch models into custom NPU programs.}
+        \resumeItem{Packaged the toolchain into a driver that compiles LLM, VLA, diffusion, and CNN models into ELFs for silicon.}
       \resumeItemListEnd
 
     \resumeProjectHeading

@@ -11,7 +11,6 @@ author_profile: true
 ### Fall 2026
 - **EE 194/290C**: [Bringup (Physical AI)](https://ucb-ee290c.github.io/semesters/fa26/)
 - **CS 164**: Programming Languages and Compilers
-- **EE 105**: [Microelectronic Devices and Circuits](https://adityamuppala.github.io/teaching105/)
 
 ### Spring 2026
 - **EE 194/290C**: Tapeout (Physical AI) [A]
